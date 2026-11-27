@@ -1,0 +1,471 @@
+[
+  {
+    "game": "Lost Pig",
+    "source": "https://raw.githubusercontent.com/Nestor-02ac/agentic-zork/7bebaaf61da206409cb76f7fe36d9bcedc066092/assets/game_log.json",
+    "sha256": "bdd45571e231f67e59d85c8c82bcf8b47c95e91363a0c21c0f6031cb5f5c2150",
+    "steps": [
+      {
+        "step": 1,
+        "action": "go east",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 2,
+        "action": "go north",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 3,
+        "action": "go west",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 4,
+        "action": "go south",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 5,
+        "action": "examine forest",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 6,
+        "action": "examine field",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 7,
+        "action": "put fire across wall",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 8,
+        "action": "put fire out in pants",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 9,
+        "action": "look",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 10,
+        "action": "take torch",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 11,
+        "action": "put torch across fire",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 12,
+        "action": "put fire across wall",
+        "score": 0,
+        "reward": 0,
+        "room": "Outside"
+      },
+      {
+        "step": 13,
+        "action": "get in wall",
+        "score": 0,
+        "reward": 0,
+        "room": "wall"
+      },
+      {
+        "step": 14,
+        "action": "look for animal",
+        "score": 1,
+        "reward": 1,
+        "room": "wall"
+      },
+      {
+        "step": 15,
+        "action": "put pants across animal",
+        "score": 1,
+        "reward": 0,
+        "room": "wall"
+      }
+    ]
+  },
+  {
+    "game": "Zork I",
+    "source": "https://raw.githubusercontent.com/Nestor-02ac/agentic-zork/7bebaaf61da206409cb76f7fe36d9bcedc066092/assets/zork1_log.json",
+    "sha256": "554bf46e81fe2be6243fbf4539e2bd26fdb4b0eb6767162c129a1d600d65518a",
+    "steps": [
+      {
+        "step": 1,
+        "action": "open mailbox",
+        "score": 0,
+        "reward": 0,
+        "room": "West House"
+      },
+      {
+        "step": 2,
+        "action": "examine leaflet",
+        "score": 0,
+        "reward": 0,
+        "room": "West House"
+      },
+      {
+        "step": 3,
+        "action": "examine house",
+        "score": 0,
+        "reward": 0,
+        "room": "West House"
+      },
+      {
+        "step": 4,
+        "action": "north",
+        "score": 0,
+        "reward": 0,
+        "room": "North House"
+      },
+      {
+        "step": 5,
+        "action": "north",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 6,
+        "action": "examine the tree",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 7,
+        "action": "north",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 8,
+        "action": "examine leaves",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 9,
+        "action": "look under leaves",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 10,
+        "action": "pull leaves",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 11,
+        "action": "south",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 12,
+        "action": "look under the tree",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 13,
+        "action": "look in the tree",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 14,
+        "action": "talk to the tree",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 15,
+        "action": "ask the tree about the path",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 16,
+        "action": "north",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 17,
+        "action": "take leaves",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 18,
+        "action": "pull leaves",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 19,
+        "action": "put down leaves",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 20,
+        "action": "west",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest"
+      },
+      {
+        "step": 21,
+        "action": "east",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 22,
+        "action": "look north",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 23,
+        "action": "look",
+        "score": 0,
+        "reward": 0,
+        "room": "Forest Path"
+      },
+      {
+        "step": 24,
+        "action": "go around forest",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 25,
+        "action": "go east",
+        "score": 0,
+        "reward": 0,
+        "room": "CanyView"
+      },
+      {
+        "step": 26,
+        "action": "look",
+        "score": 0,
+        "reward": 0,
+        "room": "CanyView"
+      },
+      {
+        "step": 27,
+        "action": "north",
+        "score": 0,
+        "reward": 0,
+        "room": "CanyView"
+      },
+      {
+        "step": 28,
+        "action": "northwest",
+        "score": 0,
+        "reward": 0,
+        "room": "Clearing"
+      },
+      {
+        "step": 29,
+        "action": "go west",
+        "score": 0,
+        "reward": 0,
+        "room": "Behind House"
+      },
+      {
+        "step": 30,
+        "action": "open window",
+        "score": 0,
+        "reward": 0,
+        "room": "Behind House"
+      },
+      {
+        "step": 31,
+        "action": "enter",
+        "score": 10,
+        "reward": 10,
+        "room": "Kitchen"
+      },
+      {
+        "step": 32,
+        "action": "take elongated brown sack",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 33,
+        "action": "take bottle",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 34,
+        "action": "examine elongated brown sack",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 35,
+        "action": "examine bottle",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 36,
+        "action": "look under elongated brown sack",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 37,
+        "action": "look in elongated brown sack",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 38,
+        "action": "west",
+        "score": 10,
+        "reward": 0,
+        "room": "Living"
+      },
+      {
+        "step": 39,
+        "action": "take elvish sword of great antiquity",
+        "score": 10,
+        "reward": 0,
+        "room": "Living"
+      },
+      {
+        "step": 40,
+        "action": "take lantern",
+        "score": 10,
+        "reward": 0,
+        "room": "Living"
+      },
+      {
+        "step": 41,
+        "action": "turn on lantern",
+        "score": 10,
+        "reward": 0,
+        "room": "Living"
+      },
+      {
+        "step": 42,
+        "action": "examine trophy case",
+        "score": 10,
+        "reward": 0,
+        "room": "Living"
+      },
+      {
+        "step": 43,
+        "action": "examine wooden door",
+        "score": 10,
+        "reward": 0,
+        "room": "Living"
+      },
+      {
+        "step": 44,
+        "action": "talk to battery-powered brass lantern",
+        "score": 10,
+        "reward": 0,
+        "room": "Living"
+      },
+      {
+        "step": 45,
+        "action": "east",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 46,
+        "action": "put bottle on table",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 47,
+        "action": "put lantern on table",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 48,
+        "action": "put sack on table",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 49,
+        "action": "take sack",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      },
+      {
+        "step": 50,
+        "action": "open sack",
+        "score": 10,
+        "reward": 0,
+        "room": "Kitchen"
+      }
+    ]
+  }
+]
